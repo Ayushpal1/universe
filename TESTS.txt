@@ -1,0 +1,40 @@
+╷
+├─ JUnit Platform Suite ✔
+├─ JUnit Jupiter ✔
+│  ├─ ClockRunnerIT ✔
+│  │  ├─ rebuildingRunnerAtMidnightBoundaryMatchesUninterruptedRun() ✔
+│  │  └─ fullDayDeliversEveryTickOnceAndInOrder() ✔
+│  ├─ SimulationClockTest ✔
+│  │  ├─ tickCannotWrap() ✔
+│  │  ├─ elapsedSecondsCannotWrap() ✔
+│  │  ├─ dayBoundariesAndLongRuns(int, long, long, long) ✔
+│  │  │  ├─ [1] 5, 17279, 0, 86395 ✔
+│  │  │  ├─ [2] 5, 17280, 1, 0 ✔
+│  │  │  ├─ [3] 7, 12343, 1, 1 ✔
+│  │  │  ├─ [4] 5, 630720000, 36500, 0 ✔
+│  │  │  └─ [5] 5, 6307200000, 365000, 0 ✔
+│  │  ├─ defaultsToFiveSecondsAndStartsAtMidnight() ✔
+│  │  ├─ advancingPreservesThePreviousState() ✔
+│  │  └─ rejectsInvalidConfiguration(int, long) ✔
+│  │     ├─ [1] 0, 0 ✔
+│  │     ├─ [2] -1, 0 ✔
+│  │     └─ [3] 5, -1 ✔
+│  └─ TickRunnerTest ✔
+│     ├─ rejectsMissingInputs() ✔
+│     └─ failedHandlerLeavesClockAtLastSuccessfulTick() ✔
+└─ JUnit Vintage ✔
+
+Test run finished after 734 ms
+[         8 containers found      ]
+[         0 containers skipped    ]
+[         8 containers started    ]
+[         0 containers aborted    ]
+[         8 containers successful ]
+[         0 containers failed     ]
+[        16 tests found           ]
+[         0 tests skipped         ]
+[        16 tests started         ]
+[         0 tests aborted         ]
+[        16 tests successful      ]
+[         0 tests failed          ]
+
